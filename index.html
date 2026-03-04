@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wiki UX</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">WIKI UX</div>
+
+        <div class="hamburger" id="hamburger">☰</div>
+
+        <div class="search-box">
+            <input type="text" id="buscador" placeholder="Buscar en la wiki...">
+        </div>
+
+        <div class="header-buttons">
+            <button class="btn btn-crear">Crear una cuenta</button>
+            <button class="btn btn-acceder">Acceder</button>
+        </div>
+    </header>
+
+    <nav class="nav" id="nav">
+        <ul>
+            <li onclick="mostrarVista('inicio')">Inicio</li>
+            <li onclick="mostrarVista('ux')">UX</li>
+            <li onclick="mostrarVista('design')">Diseño Web</li>
+            <li onclick="mostrarVista('navigation')">Navegación</li>
+            <li onclick="mostrarVista('visual-design')">Diseño Visual</li>
+            <li onclick="mostrarVista('methods-tools')">Métodos y herramientas</li>
+            <li onclick="mostrarVista('examples-links')">Ejemplos y enlaces</li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- ========================= -->
+        <!-- VISTA INICIO -->
+        <!-- ========================= -->
+
+        <section id="inicio" class="vista activa">
+
+            <section class="hero">
+                <h1>Wiki UX</h1>
+                <p>La Experiencia de Usuario (UX) es el conjunto de percepciones, emociones y respuestas que una persona experimenta al interactuar con un producto, sistema o servicio. Este concepto abarca aspectos como la usabilidad, la accesibilidad, el diseño visual, la arquitectura de la información y el impacto emocional que genera la interacción.</p>
+                <br><p>La UX se centra en comprender las necesidades y expectativas de los usuarios para diseñar soluciones funcionales, intuitivas y satisfactorias. En el entorno digital actual, la experiencia de usuario se ha convertido en un factor clave para el éxito de sitios web, aplicaciones y plataformas tecnológicas, ya que influye directamente en la satisfacción, fidelización y percepción de calidad por parte del público.</p>
+            </section>
+
+            <section class="temas">
+
+                <div class="card" onclick="mostrarVista('ux')">
+                    <div class="card-header">UX</div>
+                    <div class="card-body" id="card-ux"></div>
+                </div>
+
+                <div class="card" onclick="mostrarVista('design')">
+                    <div class="card-header">Diseño Web</div>
+                    <div class="card-body" id="card-design"></div>
+                </div>
+
+                <div class="card" onclick="mostrarVista('navigation')">
+                    <div class="card-header">Navegación</div>
+                    <div class="card-body" id="card-nav"></div>
+                </div>
+
+                <div class="card" onclick="mostrarVista('visual-design')">
+                    <div class="card-header">Diseño Visual</div>
+                    <div class="card-body" id="card-visual-design"></div>
+                </div>
+
+                <div class="card" onclick="mostrarVista('methods-tools')">
+                    <div class="card-header">Métodos y herramientas</div>
+                    <div class="card-body" id="card-methods-tools"></div>
+                </div>
+
+                <div class="card" onclick="mostrarVista('examples-links')">
+                    <div class="card-header">Ejemplos y enlaces</div>
+                    <div class="card-body" id="card-examples-links"></div>
+                </div>
+
+            </section>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- VISTA UX -->
+        <!-- ========================= -->
+
+        <section id="ux" class="vista">
+
+            <div class="vista-tema">
+
+                <aside class="menu-lateral">
+                    <h3>Secciones</h3>
+                    <ul>
+                        <li><a href="#ux-1">Descripción</a></li>
+                        <li><a href="#ux-2">Características</a></li>
+                        <li><a href="#ux-3">Elementos</a></li>
+                    </ul>
+                </aside>
+
+                <article class="contenido-tema">
+
+                    <h1>Experiencia de usuario (UX)</h1>
+
+                    <section id="ux-1">
+                        <h2>Fundamentos de la Experiencia de Usuario (UX)</h2>
+                        <p>La experiencia de usuario, comúnmente conocida como UX (User Experience), se refiere al conjunto de percepciones, emociones y respuestas que una persona experimenta al interactuar con un producto, sistema o servicio. No se limita únicamente a la funcionalidad o la estética de un diseño, sino que abarca todos los aspectos relacionados con la interacción, incluyendo la facilidad de uso, la eficiencia, la accesibilidad, la utilidad y el impacto emocional que genera en el usuario.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/ux-img-1.jpg"></div>
+                        <br><p>El concepto de UX surge de la necesidad de comprender que los productos no solo deben funcionar correctamente, sino que también deben ser satisfactorios y significativos para quienes los utilizan. Un sistema puede ser técnicamente avanzado, pero si resulta confuso, difícil de usar o frustrante, la experiencia será negativa. Por ello, la experiencia de usuario se centra en la perspectiva del usuario final, considerando sus necesidades, expectativas, habilidades y contexto de uso.</p>
+                        <br><p>Uno de los pilares fundamentales de la UX es la usabilidad. Este concepto hace referencia a la facilidad con la que una persona puede utilizar un producto para alcanzar un objetivo específico de manera eficaz, eficiente y satisfactoria. Sin embargo, la experiencia de usuario va más allá de la usabilidad, ya que también contempla factores emocionales y subjetivos. La percepción de la marca, la confianza que genera el producto y el placer que produce su uso son elementos igualmente relevantes.</p>
+                        <br><p>Otro aspecto esencial es la accesibilidad, que busca garantizar que todas las personas, independientemente de sus capacidades físicas o cognitivas, puedan interactuar con el producto sin barreras. Esto implica diseñar interfaces inclusivas que consideren distintos niveles de habilidad, dispositivos y contextos de uso. La accesibilidad no solo es una cuestión ética, sino también estratégica, ya que amplía el alcance del producto y mejora su aceptación.</p>
+                        <br><p>La arquitectura de la información también forma parte de los fundamentos de la UX. Consiste en organizar y estructurar el contenido de manera clara y coherente para facilitar su comprensión y navegación. Cuando la información está bien organizada, el usuario puede encontrar lo que busca sin esfuerzo, lo que reduce la frustración y mejora la percepción general del sistema.</p>
+                        <br><p>Además, la experiencia de usuario se apoya en la investigación. Antes de diseñar un producto, es fundamental comprender quiénes son los usuarios, qué necesidades tienen y cuáles son sus problemas. Para ello se emplean métodos como entrevistas, encuestas, pruebas de usabilidad y análisis de comportamiento. Esta información permite tomar decisiones fundamentadas y diseñar soluciones centradas en las personas.</p>
+                        <br><p>En síntesis, la experiencia de usuario es un enfoque integral que combina aspectos técnicos, psicológicos y emocionales. Su objetivo principal es crear productos que no solo funcionen correctamente, sino que también resulten intuitivos, accesibles y agradables. En un entorno cada vez más digital y competitivo, ofrecer una experiencia positiva se convierte en un factor diferenciador clave para el éxito de cualquier producto o servicio.</p>
+                    </section>
+
+                    <section id="ux-2">
+                        <h2>Proceso de Diseño Centrado en el Usuario</h2>
+                        <p>El diseño centrado en el usuario es una metodología que coloca a las personas en el centro de todo el proceso de desarrollo de un producto o servicio. Este enfoque parte del principio de que las decisiones de diseño deben basarse en las necesidades reales de los usuarios y no únicamente en suposiciones técnicas o preferencias estéticas del equipo de desarrollo.</p>
+                        <div class="contenedor-video-local">
+                            <video controls>
+                                <source src="video/what-is-ux.mp4" type="video/mp4">
+                                Tu navegador no soporta la reproducción de video.
+                            </video>
+                        </div>
+                        <br><p>El proceso comienza con una etapa de investigación. En esta fase se recopila información sobre el público objetivo, sus comportamientos, motivaciones y dificultades. Se utilizan herramientas como entrevistas, observación directa, cuestionarios y análisis de datos. El objetivo es identificar problemas específicos que el producto puede resolver y comprender el contexto en el que será utilizado.</p>
+                        <br><p>Posteriormente, se realiza una fase de definición en la que se sintetiza la información recopilada. Aquí se establecen perfiles de usuario, también conocidos como “personas”, que representan distintos tipos de usuarios con características y necesidades particulares. Esta etapa permite enfocar el diseño en soluciones concretas y relevantes.</p>
+                        <br><p>La siguiente fase es la ideación, en la que se generan múltiples propuestas de solución. Se fomenta la creatividad y la exploración de alternativas mediante técnicas como lluvias de ideas o mapas conceptuales. El propósito es considerar diversas posibilidades antes de seleccionar la opción más adecuada.</p>
+                        <br><p>Después se procede a la creación de prototipos. Un prototipo es una representación preliminar del producto que permite visualizar y probar su funcionamiento antes de desarrollarlo por completo. Puede ser un boceto en papel, una maqueta digital o una versión interactiva básica. La ventaja de los prototipos es que permiten detectar errores y realizar mejoras sin incurrir en altos costos.</p>
+                        <br><p>Una etapa fundamental es la evaluación o prueba con usuarios reales. En esta fase, las personas interactúan con el prototipo mientras los diseñadores observan su comportamiento y recopilan comentarios. Estas pruebas permiten identificar dificultades, confusiones o aspectos que pueden optimizarse. El proceso es iterativo, lo que significa que se realizan ajustes continuos hasta alcanzar una solución satisfactoria.</p>
+                        <br><p>El diseño centrado en el usuario también considera la importancia del trabajo multidisciplinario. Profesionales de distintas áreas, como diseñadores gráficos, desarrolladores, especialistas en contenido y expertos en marketing, colaboran para garantizar que el producto sea coherente y funcional en todos sus aspectos.</p>
+                        <br><p>En conclusión, el diseño centrado en el usuario es un proceso dinámico y colaborativo que busca crear soluciones efectivas mediante la comprensión profunda de las personas. Al involucrar a los usuarios en cada etapa, se incrementa la probabilidad de éxito y se reduce el riesgo de desarrollar productos que no satisfagan sus expectativas.</p>
+                    </section>
+
+                    <section id="ux-3">
+                        <h2>Elementos Clave de una Buena Experiencia Digital</h2>
+                        <p>Una experiencia digital exitosa se construye a partir de múltiples elementos que interactúan entre sí. No depende únicamente de la apariencia visual, sino de una combinación equilibrada entre funcionalidad, claridad, eficiencia y emoción.</p>
+                        <br><p>Uno de los elementos más importantes es la claridad. Una interfaz clara facilita la comprensión inmediata del sistema. Los usuarios deben poder identificar fácilmente las opciones disponibles y entender cómo realizar acciones básicas. El uso adecuado del lenguaje, la coherencia visual y la organización lógica contribuyen significativamente a este objetivo.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/ux-img-2.png"></div>
+                        <br><p>La consistencia también desempeña un papel fundamental. Cuando un producto mantiene patrones de diseño uniformes en todas sus secciones, el usuario aprende rápidamente cómo interactuar con él. Esto reduce la carga cognitiva y mejora la sensación de control. La coherencia en colores, tipografía, iconografía y estructura de navegación refuerza la familiaridad.</p>
+                        <br><p>La velocidad y el rendimiento son otros factores determinantes. En entornos digitales, los usuarios esperan respuestas rápidas. Los tiempos de carga prolongados generan frustración y pueden provocar el abandono del sitio o aplicación. Por ello, optimizar el rendimiento técnico es una parte esencial de la experiencia.</p>
+                        <br><p>La retroalimentación inmediata es igualmente relevante. Cada acción del usuario debe producir una respuesta visible o perceptible que confirme que el sistema ha registrado la interacción. Por ejemplo, un mensaje de confirmación después de enviar un formulario brinda seguridad y confianza.</p>
+                        <br><p>El diseño emocional también influye en la experiencia. Colores, imágenes y microinteracciones pueden generar sensaciones positivas y fortalecer el vínculo entre el usuario y la marca. Una experiencia agradable aumenta la probabilidad de fidelización y recomendación.</p>
+                        <br><p>La adaptabilidad es otro componente clave. Los productos digitales deben funcionar correctamente en distintos dispositivos y tamaños de pantalla. El diseño adaptable garantiza que la experiencia sea coherente tanto en computadoras como en teléfonos móviles o tabletas.</p>
+                        <br><p>Finalmente, la confianza es un elemento central. Los usuarios necesitan sentirse seguros al proporcionar información personal o realizar transacciones. La transparencia en las políticas de privacidad, la claridad en los mensajes y la estabilidad del sistema contribuyen a fortalecer esta confianza.</p>
+                        <br><p>En conjunto, estos elementos conforman una experiencia digital integral. Cuando todos funcionan de manera armoniosa, el usuario puede interactuar de forma natural, eficiente y satisfactoria.</p>
+                    </section>
+
+                </article>
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- VISTA DESIGN -->
+        <!-- ========================= -->
+
+        <section id="design" class="vista">
+
+            <div class="vista-tema">
+
+                <aside class="menu-lateral">
+                    <h3>Secciones</h3>
+                    <ul>
+                        <li><a href="#design-1">Fundamentos</a></li>
+                        <li><a href="#design-2">Elementos Visuales y Comunicación</a></li>
+                        <li><a href="#design-3">Tendencias</a></li>
+                    </ul>
+                </aside>
+
+                <article class="contenido-tema">
+
+                    <h1>Diseño Web</h1>
+
+                    <section id="design-1">
+                        <h2>Fundamentos del Diseño Web</h2>
+                        <p>El diseño web es la disciplina encargada de planificar, conceptualizar y estructurar sitios en internet, integrando aspectos visuales, funcionales y técnicos para ofrecer experiencias digitales efectivas. No se trata únicamente de la apariencia estética de una página, sino de la combinación equilibrada entre diseño gráfico, arquitectura de la información, programación y experiencia de usuario.</p>
+                        <br><p>Uno de los fundamentos principales del diseño web es la estructura. Antes de trabajar en colores o imágenes, es necesario definir la organización del contenido. Esto implica establecer jerarquías claras, distribuir secciones de manera lógica y facilitar la comprensión del mensaje principal. Una buena estructura permite que el usuario identifique rápidamente la información más relevante y navegue sin dificultad.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/web-design-1.jpg"></div>
+                        <br><p>La jerarquía visual también desempeña un papel esencial. A través del tamaño de los textos, el contraste de colores y la disposición de los elementos, se guía la atención del usuario hacia puntos clave. Los títulos, subtítulos y llamados a la acción deben destacar de forma estratégica para facilitar la lectura y la interacción.</p>
+                        <br><p>Otro fundamento importante es la coherencia. Un diseño web consistente mantiene uniformidad en tipografías, colores, estilos de botones e iconografía. Esta consistencia no solo mejora la estética, sino que también facilita la comprensión y genera confianza. Cuando un sitio mantiene patrones visuales estables, el usuario se siente más cómodo al interactuar.</p>
+                        <br><p>Además, el diseño web moderno debe considerar la adaptabilidad. Las páginas deben visualizarse correctamente en distintos dispositivos, como computadoras, tabletas y teléfonos móviles. Esto implica trabajar con estructuras flexibles que se ajusten a diferentes tamaños de pantalla sin perder funcionalidad ni claridad.</p>
+                        <br><p>Finalmente, la velocidad de carga forma parte esencial del diseño web. Un sitio lento afecta negativamente la experiencia y puede provocar que el usuario lo abandone. Optimizar imágenes, reducir elementos innecesarios y emplear buenas prácticas de desarrollo contribuyen a un rendimiento eficiente.</p>
+                        <br><p>En síntesis, el diseño web combina organización, estética y funcionalidad para crear espacios digitales claros, atractivos y efectivos. Su objetivo principal es comunicar información de manera accesible y facilitar la interacción del usuario con el contenido.</p>
+                    </section>
+
+                    <section id="design-2">
+                        <h2>Elementos Visuales y Comunicación en el Diseño Web</h2>
+                        <p>Los elementos visuales constituyen uno de los componentes más visibles y estratégicos del diseño web. A través de ellos se transmite identidad, emociones y mensajes clave. Cada decisión visual influye en la percepción que el usuario tiene del sitio y de la marca.</p>
+                        <br><p>El color es uno de los elementos más influyentes. No solo cumple una función estética, sino también psicológica. Determinadas combinaciones pueden transmitir confianza, dinamismo o profesionalismo. Además, el contraste adecuado entre fondo y texto mejora la legibilidad y contribuye a la accesibilidad.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/web-design-2.jpg"></div>
+                        <br><p>La tipografía también desempeña un papel fundamental. Elegir fuentes legibles y coherentes con la identidad del sitio facilita la lectura y refuerza el mensaje. Es importante evitar el uso excesivo de estilos diferentes, ya que puede generar desorden visual. Una buena práctica es combinar una tipografía principal para títulos y otra complementaria para el cuerpo del texto.</p>
+                        <br><p>Las imágenes y elementos gráficos enriquecen la experiencia visual. Fotografías, ilustraciones e iconos ayudan a explicar conceptos y a captar la atención del usuario. Sin embargo, deben utilizarse de forma estratégica y optimizada para no afectar el rendimiento del sitio.</p>
+                        <br><p>El espacio en blanco, a menudo subestimado, es otro recurso clave. Permite separar contenidos, mejorar la claridad y evitar la saturación visual. Un diseño equilibrado utiliza espacios vacíos para dirigir la mirada y facilitar la comprensión.</p>
+                        <br><p>La comunicación visual también incluye la disposición de botones y llamados a la acción. Estos elementos deben destacar lo suficiente para guiar al usuario hacia acciones específicas, como registrarse o realizar una compra. Su diseño debe ser claro, accesible y coherente con el estilo general del sitio.</p>
+                        <br><p>En conclusión, los elementos visuales no solo embellecen una página web, sino que comunican valores y facilitan la interacción. Un diseño visual bien planificado refuerza la identidad, mejora la usabilidad y genera una experiencia más atractiva y memorable.</p>
+                    </section>
+
+                    <section id="design-3">
+                        <h2>Tendencias y Buenas Prácticas en el Diseño Web Actual</h2>
+                        <p>El diseño web evoluciona constantemente para adaptarse a nuevas tecnologías y expectativas de los usuarios. Las tendencias actuales buscan equilibrar estética, funcionalidad y rendimiento, priorizando siempre la claridad y la experiencia.</p>
+                        <br><p>Una tendencia destacada es el diseño minimalista. Este enfoque apuesta por interfaces limpias, con pocos elementos y mensajes directos. Al reducir distracciones, se mejora la concentración del usuario en los contenidos más importantes. El minimalismo no implica ausencia de creatividad, sino una selección cuidadosa de cada componente visual.</p>
+                        <br><p>El diseño adaptable continúa siendo una práctica indispensable. Dado que gran parte del tráfico web proviene de dispositivos móviles, es fundamental que los sitios funcionen correctamente en pantallas pequeñas. Esto implica reorganizar elementos, simplificar menús y priorizar contenido esencial.</p>
+                        <br><p>Otra práctica relevante es la optimización del rendimiento. Los usuarios valoran la rapidez y la fluidez en la navegación. Por ello, se emplean técnicas para reducir tiempos de carga, como la compresión de imágenes y la simplificación del código. Un sitio eficiente mejora la satisfacción y favorece la permanencia.</p>
+                        <br><p>La accesibilidad también ha cobrado mayor importancia. Diseñar pensando en la inclusión implica considerar contrastes adecuados, textos alternativos para imágenes y navegación clara. Esto no solo amplía el alcance del sitio, sino que demuestra responsabilidad social.</p>
+                        <br><p>Finalmente, la integración de microinteracciones se ha convertido en una tendencia creciente. Pequeñas animaciones o efectos visuales que responden a las acciones del usuario aportan dinamismo y refuerzan la sensación de interacción. Cuando se utilizan con moderación, mejoran la experiencia sin afectar el rendimiento.</p>
+                        <br><p>En síntesis, el diseño web actual se orienta hacia la simplicidad, la eficiencia y la adaptabilidad. Aplicar buenas prácticas y mantenerse actualizado permite crear sitios que no solo sean visualmente atractivos, sino también funcionales y centrados en las necesidades del usuario.</p>
+                    </section>
+
+                </article>
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- VISTA NAVIGATION -->
+        <!-- ========================= -->
+
+        <section id="navigation" class="vista">
+
+            <div class="vista-tema">
+
+                <aside class="menu-lateral">
+                    <h3>Secciones</h3>
+                    <ul>
+                        <li><a href="#navigation-1">Importancia</a></li>
+                        <li><a href="#navigation-2">Tipos de Navegación</a></li>
+                        <li><a href="#navigation-3">Buenas Prácticas</a></li>
+                    </ul>
+                </aside>
+
+                <article class="contenido-tema">
+
+                    <h1>Navegación</h1>
+
+                    <section id="navigation-1">
+                        <h2>La Importancia de la Navegación en la UX</h2>
+                        <p>La navegación es uno de los elementos más críticos dentro del diseño de la experiencia de usuario, ya que determina la manera en que las personas se desplazan a través de un sistema digital para alcanzar sus objetivos. Una navegación bien estructurada facilita el acceso a la información, reduce la frustración y mejora la percepción general del producto. Por el contrario, una navegación confusa o desorganizada puede provocar desorientación y abandono.</p>
+                        <br><p>En entornos digitales como sitios web y aplicaciones móviles, los usuarios suelen buscar información de manera rápida y directa. No desean invertir tiempo en descubrir cómo funciona el sistema, sino que esperan comprenderlo casi de forma intuitiva. Por ello, la navegación debe diseñarse con base en patrones conocidos y estructuras claras que minimicen la carga cognitiva.</p>
+                        <br><p>La claridad es un principio fundamental en la navegación. Los menús deben presentar categorías comprensibles, con etiquetas precisas y descriptivas. El uso de términos ambiguos o demasiado técnicos puede generar confusión. Asimismo, la jerarquía visual ayuda a que los usuarios identifiquen qué opciones son principales y cuáles secundarias, facilitando la toma de decisiones.</p>
+                        <br><p>Otro aspecto relevante es la coherencia. La navegación debe mantenerse consistente en todas las secciones del sistema. Cuando los elementos cambian de posición o comportamiento sin una razón clara, el usuario pierde la sensación de control. Mantener patrones estables permite que la persona aprenda rápidamente cómo interactuar con la plataforma.</p>
+                        <br><p>Además, la navegación cumple una función estratégica al guiar el recorrido del usuario. A través de una estructura lógica, es posible conducirlo hacia acciones específicas como completar un formulario, realizar una compra o consultar información relevante. Esto demuestra que la navegación no solo cumple una función operativa, sino también comunicativa y estratégica.</p>
+                        <br><p>En conclusión, la navegación es la columna vertebral de cualquier experiencia digital. Diseñarla adecuadamente implica comprender las expectativas de los usuarios y organizar la información de manera clara, coherente y accesible. Una buena navegación transforma la interacción en un proceso fluido y satisfactorio.</p>
+                    </section>
+
+                    <section id="navigation-2">
+                        <h2>Tipos de Navegación en Entornos Digitales</h2>
+                        <p>Existen diversos tipos de navegación que pueden implementarse según las características del producto digital y las necesidades de los usuarios. La elección adecuada influye directamente en la eficiencia y claridad de la experiencia.</p>
+                        <br><p>La navegación global es aquella que permanece visible en la mayor parte del sistema y permite acceder a las secciones principales. Generalmente se presenta en forma de menú superior o lateral. Su objetivo es ofrecer un panorama general del contenido disponible y permitir desplazamientos rápidos entre categorías importantes.</p>
+                        <br><p>La navegación local, por su parte, se enfoca en subcategorías o contenidos específicos dentro de una sección determinada. Ayuda a profundizar en temas concretos y organiza la información en niveles jerárquicos más detallados. Este tipo de navegación es común en sitios con gran cantidad de contenido estructurado.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/navigation-1.png"></div>
+                        <br><p>Otro modelo frecuente es la navegación contextual, que aparece en función de la acción que realiza el usuario. Por ejemplo, enlaces relacionados al final de un artículo o sugerencias basadas en búsquedas anteriores. Este enfoque facilita la exploración y mantiene la continuidad en la experiencia.</p>
+                        <br><p>La navegación por búsqueda también desempeña un papel fundamental, especialmente en plataformas con amplios catálogos de información. Un motor de búsqueda eficiente permite que el usuario encuentre contenido específico sin necesidad de recorrer múltiples secciones. Para que sea efectiva, debe ofrecer resultados relevantes y permitir filtros que refinen la consulta.</p>
+                        <br><p>En dispositivos móviles, la navegación adquiere características particulares debido al tamaño reducido de la pantalla. Elementos como menús desplegables o barras inferiores optimizan el espacio disponible y mejoran la accesibilidad con el pulgar. En este contexto, la simplicidad y la priorización de opciones son esenciales.</p>
+                        <br><p>Cada tipo de navegación responde a distintas necesidades y contextos. La clave está en combinarlos de manera equilibrada para ofrecer una experiencia coherente y adaptable. Un diseño adecuado considera el comportamiento del usuario y selecciona la estructura más eficiente para facilitar la interacción.</p>
+                    </section>
+
+                    <section id="navigation-3">
+                        <h2>Buenas Prácticas para una Navegación Eficiente</h2>
+                        <p>Diseñar una navegación eficiente requiere aplicar buenas prácticas que mejoren la claridad y la fluidez de la experiencia digital. Una de las más importantes es organizar la información de manera jerárquica y lógica. Agrupar contenidos relacionados bajo categorías claras permite que el usuario comprenda rápidamente la estructura del sistema.</p>
+                        <br><p>Otra práctica esencial es limitar la cantidad de opciones visibles en el menú principal. Un exceso de categorías puede generar sobrecarga cognitiva y dificultar la toma de decisiones. Priorizar las secciones más relevantes ayuda a mantener un diseño limpio y enfocado.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/navigation-2.jpg"></div>
+                        <br><p>La visibilidad del estado actual también es clave. El usuario debe saber en qué sección se encuentra en todo momento. Elementos como indicadores de ubicación o resaltado del menú activo brindan orientación y reducen la sensación de desorientación.</p>
+                        <br><p>La consistencia en la ubicación de los elementos es igualmente importante. Cambiar la posición del menú o modificar su comportamiento entre páginas puede generar confusión. Mantener patrones uniformes refuerza la predictibilidad del sistema.</p>
+                        <br><p>Asimismo, es recomendable realizar pruebas de usabilidad para evaluar la efectividad de la navegación. Observar cómo interactúan los usuarios reales permite detectar obstáculos y oportunidades de mejora. Estas pruebas ofrecen información valiosa para optimizar la estructura y simplificar recorridos.</p>
+                        <br><p>Finalmente, la adaptabilidad es indispensable. La navegación debe funcionar correctamente en distintos dispositivos y tamaños de pantalla. Un diseño adaptable garantiza que la experiencia sea fluida tanto en computadoras como en teléfonos móviles.</p>
+                        <br><p>En síntesis, una navegación eficiente combina organización, simplicidad, coherencia y evaluación constante. Al aplicar estas buenas prácticas, se facilita la interacción y se mejora significativamente la experiencia general del usuario.</p>
+                    </section>
+
+                </article>
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- VISTA VISUAL DESIGN -->
+        <!-- ========================= -->
+
+        <section id="visual-design" class="vista">
+
+            <div class="vista-tema">
+
+                <aside class="menu-lateral">
+                    <h3>Secciones</h3>
+                    <ul>
+                        <li><a href="#visual-design-1">Principios visuales</a></li>
+                        <li><a href="#visual-design-2">Tipografía</a></li>
+                        <li><a href="#visual-design-3">Color y estilo</a></li>
+                        <li><a href="#visual-design-4">Composición</a></li>
+                    </ul>
+                </aside>
+
+                <article class="contenido-tema">
+
+                    <h1>Diseño visual</h1>
+
+                    <section id="visual-design-1">
+                        <h2>Principios visuales</h2>
+                        <p>Los principios visuales son las bases que permiten organizar los elementos gráficos de manera coherente y efectiva dentro de un diseño. Funcionan como reglas orientadoras que ayudan a estructurar la información, dirigir la atención del usuario y generar una experiencia clara y agradable. En el entorno digital, estos principios no solo influyen en la estética, sino también en la funcionalidad, la usabilidad y la percepción de marca. Comprenderlos es esencial para construir interfaces que comuniquen correctamente el mensaje y faciliten la interacción.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/visual-design-1.png"></div>
+                        <br><p>Uno de los principios fundamentales es el equilibrio. Este puede ser simétrico, cuando los elementos se distribuyen de manera uniforme a ambos lados de un eje, o asimétrico, cuando se logra estabilidad visual mediante el peso visual de los elementos, aunque no estén distribuidos de forma idéntica. El equilibrio contribuye a que el diseño se perciba estable y armonioso, evitando la sensación de desorden o saturación.</p>
+                        <br><p>La jerarquía visual es otro principio clave. Permite organizar la información según su nivel de importancia, guiando al usuario a través del contenido de manera intuitiva. Se logra mediante variaciones en tamaño, color, tipografía, posición y contraste. Una jerarquía bien definida ayuda a que el usuario identifique rápidamente títulos, subtítulos, llamados a la acción y contenido secundario, mejorando la comprensión y la navegación.</p>
+                        <br><p>El contraste se utiliza para destacar elementos importantes y generar dinamismo en el diseño. Puede aplicarse mediante diferencias de color, tamaño, forma o textura. Un buen contraste mejora la legibilidad y hace que los elementos clave sobresalgan. Sin embargo, debe emplearse con moderación para evitar una experiencia visual agresiva o confusa.</p>
+                        <br><p>La alineación y la proximidad también son principios esenciales. La alineación crea orden y cohesión, mientras que la proximidad agrupa elementos relacionados, facilitando su interpretación. Cuando estos principios se aplican correctamente, el diseño adquiere una estructura clara, profesional y funcional que favorece la experiencia del usuario.</p>
+                    </section>
+
+                    <section id="visual-design-2">
+                        <h2>Tipografía</h2>
+                        <p>La tipografía es uno de los elementos más influyentes en el diseño visual, ya que transmite personalidad, tono y claridad al mensaje. No se trata únicamente de elegir una fuente atractiva, sino de seleccionar y combinar estilos tipográficos que refuercen la identidad del proyecto y mejoren la legibilidad. En entornos digitales, una tipografía bien seleccionada puede marcar la diferencia entre una experiencia agradable y una difícil de leer.</p>
+                        <br><p>Existen diferentes clasificaciones tipográficas, como serif, sans serif, script y display. Las tipografías serif suelen asociarse con formalidad y tradición, mientras que las sans serif transmiten modernidad y limpieza. Las script evocan elegancia o creatividad, y las display se utilizan principalmente para títulos llamativos. Elegir la categoría adecuada depende del contexto, el público objetivo y la personalidad de la marca.</p>
+                        <br><p>La jerarquía tipográfica es fundamental para organizar el contenido. Se establece mediante variaciones en tamaño, peso (bold, regular, light), estilo y espaciado. Una jerarquía clara facilita la lectura y ayuda al usuario a identificar rápidamente la información principal. Además, mantener coherencia en el uso de estilos tipográficos refuerza la identidad visual del sitio web.</p>
+                        <br><p>El espaciado también juega un papel crucial. El interlineado, el espacio entre letras y los márgenes influyen directamente en la legibilidad. Un texto demasiado compacto puede resultar difícil de leer, mientras que uno demasiado separado puede perder cohesión. Encontrar el equilibrio adecuado mejora significativamente la experiencia del usuario.</p>
+                        <br><p>Finalmente, es recomendable limitar la cantidad de tipografías utilizadas en un mismo proyecto. Generalmente, combinar dos o tres fuentes bien seleccionadas es suficiente para lograr variedad sin sacrificar coherencia. La tipografía, cuando se utiliza estratégicamente, se convierte en una herramienta poderosa de comunicación visual.</p>
+                    </section>
+
+                    <section id="visual-design-3">
+                        <h2>Color y estilo</h2>
+                        <p>El color es uno de los recursos más poderosos en el diseño visual, ya que influye directamente en las emociones, percepciones y decisiones del usuario. Cada color puede evocar sensaciones específicas y contribuir a construir la identidad de una marca. En un sitio web, la selección adecuada de la paleta cromática es esencial para generar coherencia y reconocimiento visual.</p>
+                        <br><p>La teoría del color proporciona herramientas para crear combinaciones armoniosas. Conceptos como colores complementarios, análogos y triádicos permiten desarrollar esquemas visuales equilibrados. Además, el contraste entre colores puede mejorar la accesibilidad y la legibilidad, especialmente en textos y botones de acción.</p>
+                        <br><p>El estilo visual, por su parte, define la personalidad estética del proyecto. Puede ser minimalista, corporativo, creativo, elegante o dinámico, entre otros. Este estilo se construye mediante la combinación de colores, tipografía, iconografía, imágenes y elementos gráficos. Mantener coherencia en todos estos componentes refuerza la identidad y genera una experiencia consistente.</p>
+                        <br><p>La accesibilidad es un aspecto crucial en el uso del color. Es importante asegurar suficiente contraste entre fondo y texto para facilitar la lectura, especialmente para personas con dificultades visuales. Un diseño inclusivo considera estas variables y busca que el contenido sea comprensible para la mayor cantidad de usuarios posible.</p>
+                        <br><p>En conjunto, el color y el estilo no solo embellecen un sitio web, sino que comunican valores, emociones y propósito. Una elección estratégica de estos elementos fortalece la conexión con el público y mejora la experiencia general del usuario.</p>
+                    </section>
+
+                    <section id="visual-design-4">
+                        <h2>Composición</h2>
+                        <p>La composición se refiere a la forma en que se organizan y distribuyen los elementos dentro de un espacio visual. En diseño web, una buena composición garantiza que el contenido sea claro, atractivo y funcional. Implica considerar la ubicación de textos, imágenes, botones y espacios en blanco para lograr una estructura equilibrada y fácil de navegar.</p>
+                        <br><p>Uno de los conceptos más utilizados en composición es la regla de los tercios, que propone dividir el espacio en una cuadrícula imaginaria para ubicar los elementos más importantes en puntos estratégicos. Esta técnica ayuda a crear diseños más dinámicos y naturales, evitando composiciones rígidas o monótonas.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/visual-design-2.jpg"></div>
+                        <br><p>El uso del espacio en blanco es igualmente importante. Lejos de ser un espacio vacío sin utilidad, el espacio en blanco permite que los elementos respiren y mejora la legibilidad. Un diseño saturado puede resultar abrumador, mientras que uno con suficiente espacio transmite claridad y profesionalismo.</p>
+                        <br><p>La consistencia en la estructura también es esencial. Utilizar retículas o sistemas de cuadrícula facilita la alineación y organización del contenido. Esto no solo mejora la estética, sino que también optimiza la experiencia del usuario al crear patrones previsibles y fáciles de seguir.</p>
+                        <br><p>En definitiva, la composición integra todos los elementos del diseño visual en un conjunto armonioso y funcional. Cuando se aplica correctamente, permite que el mensaje principal destaque y que la navegación sea intuitiva, contribuyendo a una experiencia digital efectiva y agradable.</p>
+                    </section>
+
+                </article>
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- VISTA METHODS AND TOOLS -->
+        <!-- ========================= -->
+
+        <section id="methods-tools" class="vista">
+
+            <div class="vista-tema">
+
+                <aside class="menu-lateral">
+                    <h3>Secciones</h3>
+                    <ul>
+                        <li><a href="#methods-tools-1">Wireframes y prototipos</a></li>
+                        <li><a href="#methods-tools-2">Journey maps</a></li>
+                        <li><a href="#methods-tools-3">Pruebas de usabilidad</a></li>
+                    </ul>
+                </aside>
+
+                <article class="contenido-tema">
+
+                    <h1>Métodos y herramientas</h1>
+
+                    <section id="methods-tools-1">
+                        <h2>Wireframes y prototipos</h2>
+                        <p>Los wireframes y prototipos son herramientas fundamentales en el proceso de diseño digital, ya que permiten visualizar y validar ideas antes de iniciar el desarrollo definitivo de un producto. Un wireframe es una representación esquemática de una interfaz que muestra la estructura básica, la distribución de los elementos y la jerarquía de la información. Su propósito principal es definir cómo se organizará el contenido y cómo interactuará el usuario con él, sin enfocarse en detalles visuales como colores o estilos gráficos.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/ux-tools-1.webp"></div>
+                        <br><p>Los wireframes pueden elaborarse en distintos niveles de fidelidad. Los de baja fidelidad suelen ser bocetos simples, incluso dibujados a mano, que permiten explorar rápidamente múltiples ideas. Los de media y alta fidelidad incluyen mayor precisión en proporciones, tipografía y componentes, acercándose más a la versión final del producto. Esta progresión facilita la toma de decisiones y la corrección temprana de errores estructurales.</p>
+                        <br><p>Por otro lado, los prototipos van un paso más allá al simular la interacción real del usuario con la interfaz. Permiten hacer clic en botones, navegar entre pantallas y experimentar flujos completos de uso. Existen prototipos estáticos, que solo muestran pantallas conectadas, y prototipos interactivos avanzados, que incorporan animaciones, transiciones y comportamientos dinámicos. Esta herramienta es especialmente útil para presentar propuestas a clientes o equipos de desarrollo.</p>
+                        <br><p>El uso de wireframes y prototipos reduce riesgos y costos, ya que permite detectar problemas de navegación, redundancias o fallos en la arquitectura de información antes de invertir recursos en programación. Además, fomentan la colaboración entre diseñadores, desarrolladores y stakeholders, ya que todos pueden visualizar claramente la propuesta y aportar mejoras desde etapas tempranas.</p>
+                        <br><p>En conjunto, estas herramientas facilitan un proceso iterativo y centrado en el usuario. Al probar y ajustar constantemente las propuestas, se logra un producto final más coherente, funcional y alineado con las necesidades reales del público objetivo.</p>
+                    </section>
+
+                    <section id="methods-tools-2">
+                        <h2>Journey maps</h2>
+                        <p>Los journey maps, o mapas de experiencia del usuario, son herramientas estratégicas que permiten visualizar el recorrido completo que realiza una persona al interactuar con un producto o servicio. Su objetivo es comprender las emociones, necesidades, puntos de contacto y posibles fricciones que surgen durante cada etapa del proceso. Esta representación gráfica ayuda a identificar oportunidades de mejora y optimización en la experiencia general.</p>
+                        <br><p>Un journey map generalmente se estructura en etapas cronológicas, como descubrimiento, consideración, compra y postventa. En cada fase se detallan las acciones del usuario, sus pensamientos, emociones y los canales de interacción utilizados. Esta información se obtiene mediante investigación previa, entrevistas, encuestas o análisis de datos reales, lo que garantiza que el mapa refleje situaciones auténticas y no suposiciones.</p>
+                        <br><p>Una de las principales ventajas de los journey maps es que permiten detectar puntos críticos donde el usuario puede experimentar frustración o abandono. Al identificar estos momentos, el equipo puede diseñar soluciones específicas que mejoren la experiencia, como simplificar formularios, optimizar tiempos de carga o clarificar mensajes informativos.</p>
+                        <br><p>Además, esta herramienta fomenta la empatía dentro del equipo de trabajo. Al visualizar el proceso desde la perspectiva del usuario, se fortalece el enfoque centrado en la persona y se alinean los objetivos del negocio con las expectativas del público. Esto contribuye a desarrollar productos más humanos y relevantes.</p>
+                        <br><p>En definitiva, los journey maps no solo describen un recorrido, sino que revelan oportunidades estratégicas para innovar y diferenciarse. Su implementación adecuada permite diseñar experiencias coherentes, satisfactorias y orientadas a la fidelización del usuario.</p>
+                    </section>
+
+                    <section id="methods-tools-3">
+                        <h2>Pruebas de usabilidad</h2>
+                        <p>Las pruebas de usabilidad son un método esencial para evaluar la eficacia, eficiencia y satisfacción con la que los usuarios interactúan con un producto digital. Su propósito es identificar problemas reales en la experiencia antes del lanzamiento o durante fases de mejora continua. A diferencia de las evaluaciones teóricas, estas pruebas se basan en la observación directa del comportamiento de usuarios reales.</p>
+                        <br><p>Existen diferentes tipos de pruebas de usabilidad. Las presenciales permiten observar directamente a la persona mientras realiza tareas específicas, lo que facilita detectar dudas, errores o dificultades. Las pruebas remotas, por otro lado, se realizan a distancia mediante plataformas digitales, ampliando el alcance geográfico y reduciendo costos. También existen pruebas moderadas, guiadas por un facilitador, y no moderadas, donde el usuario interactúa de forma independiente.</p>
+                        <br><p>Durante una prueba de usabilidad se definen tareas concretas que el usuario debe completar, como registrarse, realizar una compra o encontrar información específica. Se analizan métricas como el tiempo de ejecución, la tasa de éxito y la cantidad de errores cometidos. Además, se recopilan comentarios cualitativos que permiten comprender las percepciones y emociones del participante.</p>
+                        <br><p>Los resultados obtenidos proporcionan información valiosa para optimizar la interfaz, simplificar procesos y mejorar la claridad del contenido. Muchas veces, pequeños ajustes derivados de estas pruebas pueden tener un impacto significativo en la satisfacción y retención de usuarios.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/ux-tools-2.png"></div>
+                        <br><p>Implementar pruebas de usabilidad de manera periódica fomenta una cultura de mejora continua. En lugar de basarse únicamente en suposiciones, el equipo toma decisiones fundamentadas en datos reales, lo que aumenta las probabilidades de éxito del producto y fortalece la confianza del usuario en la plataforma.</p>
+                    </section>
+
+                </article>
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- VISTA EXAMPLES AND LINKS -->
+        <!-- ========================= -->
+
+        <section id="examples-links" class="vista">
+
+            <div class="vista-tema">
+
+                <aside class="menu-lateral">
+                    <h3>Secciones</h3>
+                    <ul>
+                        <li><a href="#examples-links-1">Casos de ejemplo: Aplicación de UX/UI</a></li>
+                        <li><a href="#examples-links-2">Glosario UI/UX</a></li>
+                        <li><a href="#examples-links-3">Artículos y Recursos Educativos</a></li>
+                        <li><a href="#examples-links-4">Bibliotecas y Sistemas de Diseño</a></li>
+                        <li><a href="#examples-links-5">Wikis y Documentación</a></li>
+                        <li><a href="#examples-links-6">Inspiración y Referencias Visuales</a></li>
+                        <li><a href="#examples-links-7">Herramientas y Recursos Prácticos</a></li>
+                    </ul>
+                </aside>
+
+                <article class="contenido-tema">
+
+                    <h1>Ejemplos y enlaces</h1>
+
+                    <section id="examples-links-1">
+                        <h2>Casos de ejemplo: Aplicación de UX/UI</h2>
+                        <p>El diseño UX/UI ha demostrado ser un factor determinante en el éxito de productos digitales en distintos sectores. A través de metodologías centradas en el usuario, investigación previa y pruebas constantes, diversas organizaciones han logrado optimizar sus plataformas, mejorar la satisfacción de sus clientes y aumentar sus conversiones. A continuación, se presentan tres casos breves que ilustran cómo la correcta aplicación de principios de experiencia de usuario e interfaz impacta directamente en los resultados.</p>
+                        <br><p><strong>Caso 1: Rediseño de una tienda en línea.</strong> Una empresa de comercio electrónico detectó que los usuarios abandonaban el proceso de compra antes de finalizar el pago. Tras realizar pruebas de usabilidad y analizar el recorrido del usuario, se identificaron problemas como formularios extensos, botones poco visibles y una navegación confusa. El equipo de diseño simplificó el proceso a menos pasos, mejoró la jerarquía visual de los llamados a la acción y optimizó la versión móvil. Como resultado, la tasa de conversión aumentó significativamente y se redujo el abandono del carrito. Este caso demuestra cómo pequeños ajustes en la interfaz pueden generar grandes mejoras en la experiencia y en los indicadores de negocio.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/links-1.webp"></div>
+                        <br><p><strong>Caso 2: Aplicación móvil de servicios financieros.</strong> Una fintech buscaba atraer a usuarios jóvenes, pero su aplicación resultaba compleja y poco intuitiva. Mediante la creación de wireframes, prototipos interactivos y pruebas con usuarios reales, el equipo rediseñó la estructura de la información y simplificó el lenguaje técnico. Se incorporaron gráficos claros para visualizar movimientos y se priorizó la accesibilidad. El nuevo diseño logró aumentar el tiempo de permanencia en la app y mejorar la percepción de confianza. Este ejemplo evidencia la importancia de comprender al público objetivo y adaptar tanto la experiencia como la interfaz a sus necesidades específicas.</p>
+                        <br><p><strong>Caso 3: Plataforma educativa en línea.</strong> Una institución que ofrecía cursos virtuales enfrentaba bajas tasas de finalización. Tras desarrollar journey maps, se identificó que los estudiantes se sentían desorientados dentro de la plataforma y tenían dificultades para ubicar recursos clave. El rediseño incluyó una navegación más clara, paneles personalizados con seguimiento de progreso y notificaciones amigables. Además, se optimizó la organización visual de los contenidos para evitar sobrecarga de información. Posteriormente, se observó un incremento en la participación y en la finalización de cursos. Este caso resalta cómo la experiencia del usuario influye directamente en el compromiso y la motivación.</p>
+                        <div class="contenedor-imagen"><img src="img/sections/links-2.png"></div>
+                        <br><p>Estos ejemplos reflejan que el diseño UX/UI no se limita a la apariencia visual, sino que integra investigación, estrategia y análisis continuo. Al centrarse en las necesidades reales del usuario, es posible crear soluciones digitales más eficientes, accesibles y satisfactorias. La implementación adecuada de estos principios no solo mejora la interacción, sino que también fortalece la competitividad y el valor de cualquier proyecto digital.</p>
+                    </section>
+
+                    <section id="examples-links-2">
+                        <h2>Glosario UI/UX</h2>
+                        <p><strong>Accesibilidad:</strong> Conjunto de prácticas que garantizan que un producto digital pueda ser utilizado por la mayor cantidad de personas posible, incluyendo aquellas con discapacidades visuales, auditivas, motoras o cognitivas. Implica considerar contraste de color, navegación por teclado, textos alternativos y estructura clara del contenido.</p>
+                        <br><p><strong>Arquitectura de información:</strong> Organización y estructuración del contenido dentro de un sitio web o aplicación. Su objetivo es facilitar que los usuarios encuentren la información de manera rápida e intuitiva mediante categorías, jerarquías y sistemas de navegación claros.</p>
+                        <br><p><strong>Benchmarking:</strong> Proceso de análisis comparativo en el que se estudian productos o servicios similares para identificar buenas prácticas, oportunidades de mejora y tendencias del mercado en términos de experiencia e interfaz.</p>
+                        <br><p><strong>Botón CTA (Call to Action):</strong> Elemento interactivo diseñado para motivar al usuario a realizar una acción específica, como registrarse, comprar o descargar. Su diseño, ubicación y redacción son fundamentales para la conversión.</p>
+                        <br><p><strong>Design System:</strong> Conjunto organizado de componentes, estilos, guías y reglas que garantizan coherencia visual y funcional en un producto digital. Facilita el trabajo colaborativo y la escalabilidad del diseño.</p>
+                        <br><p><strong>Experiencia de Usuario (UX):</strong> Percepción general que tiene una persona al interactuar con un producto o servicio digital. Incluye aspectos emocionales, funcionales y de usabilidad que influyen en la satisfacción del usuario.</p>
+                        <br><p><strong>Interfaz de Usuario (UI):</strong> Conjunto de elementos visuales e interactivos que permiten la comunicación entre el usuario y el sistema, como botones, tipografías, colores, iconos y menús.</p>
+                        <br><p><strong>Journey Map:</strong> Representación visual del recorrido que realiza un usuario al interactuar con un producto o servicio, identificando etapas, emociones, puntos de contacto y oportunidades de mejora.</p>
+                        <br><p><strong>Mockup:</strong> Representación visual de alta fidelidad que muestra el aspecto final de una interfaz, incluyendo colores, tipografías e imágenes, pero sin interacción funcional.</p>
+                        <br><p><strong>Prototipo:</strong> Versión preliminar e interactiva de un producto digital que permite simular la navegación y validar funcionalidades antes del desarrollo definitivo.</p>
+                        <br><p><strong>Responsive Design:</strong> Enfoque de diseño que permite que un sitio web o aplicación se adapte correctamente a diferentes tamaños de pantalla, como computadoras, tabletas y teléfonos móviles.</p>
+                        <br><p><strong>Usabilidad:</strong> Medida de qué tan fácil, eficiente y satisfactorio resulta para un usuario completar tareas dentro de un producto digital.</p>
+                        <br><p><strong>Wireframe:</strong> Esquema estructural de una interfaz que muestra la distribución básica de elementos y la jerarquía de información sin incluir detalles visuales definitivos.</p>
+                        <br><p><strong>Testing A/B:</strong> Método de evaluación en el que se comparan dos versiones de un mismo elemento o interfaz para determinar cuál ofrece mejores resultados en términos de interacción o conversión.</p>
+                        <br><p><strong>Flujo de usuario:</strong> Secuencia de pasos que una persona sigue para completar una tarea específica dentro de un sitio web o aplicación, como registrarse o realizar una compra.</p>
+                        <br><p><strong>Interacción:</strong> Forma en que el usuario se comunica con el sistema mediante acciones como hacer clic, desplazarse, escribir o deslizar en pantalla.</p>
+                        <br><p><strong>Feedback visual:</strong> Respuesta gráfica que recibe el usuario después de realizar una acción, como un cambio de color en un botón o un mensaje de confirmación.</p>
+                        <br><p><strong>Persona:</strong> Representación ficticia basada en datos reales que describe el perfil, necesidades, objetivos y comportamientos de un grupo de usuarios objetivo.</p>
+                        <br><p><strong>Jerarquía visual:</strong> Organización de elementos gráficos de acuerdo con su nivel de importancia, guiando la atención del usuario de forma clara y estructurada.</p>
+                        <br><p><strong>Grid o retícula:</strong> Sistema de líneas guía que ayuda a organizar y alinear elementos dentro de una interfaz para lograr coherencia y equilibrio visual.</p>
+                    </section>
+
+                    <section id="examples-links-3">
+                        <h2>Artículos y Recursos Educativos</h2>
+                        <ul>
+                            <li><a href="https://www.nngroup.com/articles/" target="_blank">Nielsen Norman Group (NN/g) – Artículos e investigaciones sobre UX</a></li>
+                            <li><a href="https://www.interaction-design.org/literature" target="_blank">Interaction Design Foundation – Biblioteca de artículos y cursos</a></li>
+                            <li><a href="https://www.smashingmagazine.com/category/uxdesign" target="_blank">Smashing Magazine – Artículos sobre diseño web y UX/UI</a></li>
+                            <li><a href="https://uxdesign.cc/" target="_blank">UX Collective (Medium) – Publicaciones sobre experiencia de usuario</a></li>
+                            <li><a href="https://design.google/library/" target="_blank">Google UX Design – Guías y recursos prácticos</a></li>
+                        </ul>
+                    </section>
+
+                    <section id="examples-links-4">
+                        <h2>Bibliotecas y Sistemas de Diseño</h2>
+                        <ul>
+                            <li><a href="https://m3.material.io/" target="_blank">Material Design (Google) – Sistema de diseño completo</a></li>
+                            <li><a href="https://developer.apple.com/design/human-interface-guidelines/" target="_blank">Apple Human Interface Guidelines – Guías oficiales de diseño</a></li>
+                            <li><a href="https://www.ibm.com/design/language/" target="_blank">IBM Design Language – Sistema de diseño empresarial</a></li>
+                            <li><a href="https://atlassian.design/" target="_blank">Atlassian Design System – Componentes y patrones UI</a></li>
+                            <li><a href="https://fluent2.microsoft.design/" target="_blank">Microsoft Fluent Design – Sistema de diseño multiplataforma</a></li>
+                        </ul>
+                    </section>
+
+                    <section id="examples-links-5">
+                        <h2>Wikis y Documentación</h2>
+                        <ul>
+                            <li><a href="https://es.wikipedia.org/wiki/Experiencia_de_usuario" target="_blank">Wikipedia – Experiencia de usuario</a></li>
+                            <li><a href="https://es.wikipedia.org/wiki/Interfaz_de_usuario" target="_blank">Wikipedia – Interfaz de usuario</a></li>
+                            <li><a href="https://www.usability.gov/" target="_blank">Usability.gov – Recursos y fundamentos de UX</a></li>
+                            <li><a href="https://www.interaction-design.org/literature/topics" target="_blank">UX Wiki – Interaction Design Foundation</a></li>
+                        </ul>
+                    </section>
+
+                    <section id="examples-links-6">
+                        <h2>Inspiración y Referencias Visuales</h2>
+                        <ul>
+                            <li><a href="https://www.behance.net/" target="_blank">Behance – Portafolios y proyectos de diseño</a></li>
+                            <li><a href="https://dribbble.com/" target="_blank">Dribbble – Inspiración en interfaces y diseño visual</a></li>
+                            <li><a href="https://www.awwwards.com/" target="_blank">Awwwards – Sitios web destacados por su diseño</a></li>
+                            <li><a href="https://mobbin.com/" target="_blank">Mobbin – Biblioteca de interfaces móviles reales</a></li>
+                        </ul>
+                    </section>
+
+                    <section id="examples-links-7">
+                        <h2>Herramientas y Recursos Prácticos</h2>
+                        <ul>
+                            <li><a href="https://www.figma.com/community" target="_blank">Figma Community – Plantillas y sistemas UI</a></li>
+                            <li><a href="https://uxtools.co/" target="_blank">UX Tools – Comparativa de herramientas UX</a></li>
+                            <li><a href="https://fonts.google.com/" target="_blank">Google Fonts – Biblioteca de tipografías gratuitas</a></li>
+                            <li><a href="https://coolors.co/" target="_blank">Coolors – Generador de paletas de colores</a></li>
+                        </ul>
+                    </section>
+
+                </article>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <span>Créditos</span>
+        <span>Legales</span>
+        <span>Glosario</span>
+        <span>Referencias</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
